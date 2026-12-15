@@ -1,0 +1,11 @@
+{
+  "name": "reycompare",
+  "description": "Compare travel, mobile, broadband, energy, VPN, software and shopping deals across the UK, Europe, the US, Canada and Australia. Four read-only tools; affiliate links disclosed.",
+  "version": "1.0.0",
+  "author": { "name": "Rey Labs Ltd", "email": "hello@reycompare.com" },
+  "homepage": "https://reycompare.com/connect",
+  "repository": "https://github.com/yochson12/reycompare-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["price comparison", "deals", "travel", "esim", "sim-only", "broadband", "energy", "vpn", "shopping", "mcp"],
+  "logo": "assets/logo.svg"
+}
